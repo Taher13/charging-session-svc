@@ -1,0 +1,16 @@
+{
+  "repo_notes": [
+    {
+      "content": "Fictional demo service (synthetic data, WMI ZZZ VINs). charging-session-svc tracks DC fast-charging sessions and serves vehicle charge-controller diagnostic logs from var/logs/<VIN>/. Owned by Charging Platform (#charging-platform). Go 1.22 + chi, in-memory store in internal/store, HTTP handlers in internal/api. Fleet inventory and the remediation process live in the Taher13/security-remediation control repo."
+    }
+  ],
+  "pages": [
+    {
+      "title": "What this service does and who calls it",
+      "purpose": "Explain the service's purpose, every endpoint, its data model, where its data and logs live, and which clients call it (EVSE backend, mobile app, service tooling pulling diagnostic logs), so a reviewer unfamiliar with the repo can judge a change.",
+      "page_notes": [
+        {"content": "Callers (fictional): the charging-station backend starts and stops sessions; the owner mobile app reads sessions by VIN; service-portal-bff and support tooling download diagnostic logs via /v1/vehicles/{vin}/logs."}
+      ]
+    }
+  ]
+}
