@@ -1,0 +1,8 @@
+language = "go"
+setup = "go mod download"
+security_dir = "tests/security"
+characterization_dir = "tests/characterization"
+target_style = "go-packages"
+security_cmd = "go test -count=1 {targets}"
+characterization_cmd = "go test -count=1 ./tests/characterization/..."
+full_test_cmd = "go test -count=1 ./..."
